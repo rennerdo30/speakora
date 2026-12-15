@@ -1,7 +1,7 @@
 # Base image - supports both CPU and GPU (NVIDIA CUDA)
 # For GPU: Use nvidia/cuda:12.1-runtime-ubuntu22.04 as base
-# For CPU: Use python:3.10-slim
-ARG BASE_IMAGE=python:3.10-slim
+# For CPU: Use python:3.12-slim
+ARG BASE_IMAGE=python:3.12-slim
 FROM ${BASE_IMAGE}
 
 # Install system dependencies
